@@ -1,16 +1,17 @@
-## Hi there 👋
+![Zurie Ismail, Power BI and SQL Consultant](banner.png)
 
-<!--
-**zi-analytics/zi-analytics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Cost, margin and delivery dashboards for logistics and e-commerce
 
-Here are some ideas to get you started:
+I help businesses turn messy spreadsheets into clear Power BI dashboards. I bring 12 years of media experience in turning data into decisions, and a degree in Air Transport and Seaport.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+| Business question | Project | Data |
+|---|---|---|
+| Do late deliveries go with bad reviews? | [Olist late delivery](https://github.com/zi-analytics/olist-late-delivery-powerbi) | Public |
+| Where should a transit operator focus capacity? | [Transport ridership](https://github.com/zi-analytics/my-transport-ridership-dashboard) | Public |
+| Which TV slots work as signature belts? | [8TV signature belts](https://github.com/zi-analytics/8tv-signature-belts-powerbi) | Synthetic |
+
+**Tools:** Power BI, DAX, Power Query, SQL, Excel
+
+**Available for freelance projects and contract roles:** [Message me on LinkedIn](https://www.linkedin.com/in/zurie-i-8b1a36452)

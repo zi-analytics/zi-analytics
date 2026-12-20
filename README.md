@@ -9,6 +9,7 @@ I help businesses turn messy spreadsheets into clear Power BI dashboards. I brin
 | Business question | Project | Data |
 |---|---|---|
 | Do late deliveries go with bad reviews? | [Olist late delivery](https://github.com/zi-analytics/olist-late-delivery-powerbi) | Public |
+| Which hours should a pizza place use its own rider instead of a delivery platform? | [Pizza delivery decision](https://github.com/zi-analytics/pizza-delivery-decision-powerbi) | Public (fictional) |
 | Where should a transit operator focus capacity? | [Transport ridership](https://github.com/zi-analytics/my-transport-ridership-dashboard) | Public |
 | Which TV slots work as signature belts? | [8TV signature belts](https://github.com/zi-analytics/8tv-signature-belts-powerbi) | Synthetic |
 
